@@ -1,0 +1,18 @@
+Delta Print Co.
+INVOICE
+Invoice No: INV-107692 Date: 2025-03-20
+Bill To: Omar Sahin
+No 69 Park Road
+64381 Vienna
+Item Qty Price Total
+Milk 1L 8 52.64 421.13
+Label roll 12 199.42 2,393.03
+USB cable 10 262.72 2,627.22
+HDMI adapter 3 156.93 470.80
+Folder set 9 38.21 343.87
+Subtotal 6,256.05
+VAT 18% 1,126.09
+TOTAL DUE 7,382.14
+IBAN: TR066324122534508531582962
+Returns are accepted within 14 days with this receipt.
+Payment is due within 30 days of the invoice date.

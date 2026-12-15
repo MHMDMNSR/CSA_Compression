@@ -1,0 +1,18 @@
+Northwind Office
+No 145 Oak Avenue
+43038 Vienna
+Date 2024-07-28 19:42
+Cheese 500g 10.08
+Milk 1L 6.41
+Folder set 120.54
+Water 6x1.5L 28.84
+Ink cartridge 96.06
+HDMI adapter 220.31
+Desk lamp 12.39
+Tape dispenser 245.93
+Milk 1L 241.52
+Whiteboard pen 31.66
+TOTAL 1013.75
+CARD **** **** **** 5728
+Transaction ID TRX696651174
+Thank you for shopping

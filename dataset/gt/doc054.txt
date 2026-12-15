@@ -1,0 +1,12 @@
+Membership Application Form
+Reference: APP-7939847
+Full Name: Emre Novak
+ID Number: 18098325794
+Date of Birth: 26/08/1980
+Phone: +90 546 153 35 35
+Email: emre.novak@example.com
+Address: No 38 Bagdat Cad.
+58575 Madrid
+Signed on: 2023-01-22
+I confirm that the information given above is correct.
+Personal data is processed according to the privacy notice.

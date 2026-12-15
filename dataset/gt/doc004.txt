@@ -1,0 +1,18 @@
+Bosphorus Trading
+INVOICE
+Invoice No: INV-619883 Date: 2024-06-21
+Bill To: Ali Celik
+No 16 Bagdat Cad.
+91033 Berlin
+Item Qty Price Total
+Desk lamp 3 286.39 859.17
+Whiteboard pen 3 38.95 116.86
+Paper A4 box 6 173.67 1,042.02
+Folder set 2 171.94 343.88
+Keyboard 12 22.11 265.26
+Subtotal 2,627.19
+VAT 18% 472.89
+TOTAL DUE 3,100.09
+IBAN: TR803064702767672372272207
+Please quote the invoice number with your payment.
+Thank you for your business and continued trust.

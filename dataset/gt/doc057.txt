@@ -1,0 +1,14 @@
+Northwind Office
+No 106 Park Road
+39113 Bursa
+Date 2025-01-08 20:03
+Milk 1L 5.66
+Office chair 21.64
+Monitor stand 14.70
+Tape dispenser 181.99
+Milk 1L 210.20
+Tea 500g 109.82
+TOTAL 544.02
+CARD **** **** **** 3272
+Transaction ID TRX964057167
+Thank you for shopping

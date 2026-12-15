@@ -1,0 +1,22 @@
+Blue Harbor Inc.
+INVOICE
+Invoice No: INV-568582 Date: 2023-06-16
+Bill To: Irem Hassan
+No 9 Lake View Dr.
+78939 Antalya
+Item Qty Price Total
+Bread 8 73.76 590.12
+Water 6x1.5L 5 131.42 657.08
+Coffee beans 1kg 6 352.13 2,112.79
+Milk 1L 6 118.36 710.15
+Rice 2kg 6 325.43 1,952.57
+Notebook pack 1 258.56 258.56
+Bread 4 95.20 380.79
+Tea 500g 6 139.53 837.20
+Coffee beans 1kg 9 56.58 509.24
+Subtotal 8,008.49
+VAT 18% 1,441.53
+TOTAL DUE 9,450.02
+IBAN: TR561387932349411465876322
+Late payments are subject to a monthly fee of 1.5 percent.
+Please quote the invoice number with your payment.

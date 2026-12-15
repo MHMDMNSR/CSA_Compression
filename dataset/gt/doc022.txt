@@ -1,0 +1,12 @@
+Membership Application Form
+Reference: APP-7029205
+Full Name: Can Garcia
+ID Number: 26951681536
+Date of Birth: 11/10/1990
+Phone: +90 513 877 45 71
+Email: can.garcia@example.com
+Address: No 187 Istiklal Cad.
+59176 Berlin
+Signed on: 2026-11-22
+I confirm that the information given above is correct.
+Personal data is processed according to the privacy notice.

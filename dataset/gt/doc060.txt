@@ -1,0 +1,22 @@
+Atlas Supply Ltd.
+INVOICE
+Invoice No: INV-330022 Date: 2023-10-06
+Bill To: Sofia Garcia
+No 191 Istiklal Cad.
+24457 Berlin
+Item Qty Price Total
+Milk 1L 7 88.61 620.25
+Folder set 4 312.46 1,249.83
+Tomatoes 1kg 3 260.90 782.70
+Water 6x1.5L 5 387.95 1,939.77
+Keyboard 9 268.82 2,419.36
+Office chair 2 64.45 128.90
+USB cable 10 276.17 2,761.70
+Bread 9 144.92 1,304.24
+Whiteboard pen 11 131.03 1,441.32
+Subtotal 12,648.06
+VAT 18% 2,276.65
+TOTAL DUE 14,924.72
+IBAN: TR772956232902170126765658
+Late payments are subject to a monthly fee of 1.5 percent.
+Payment is due within 30 days of the invoice date.

@@ -1,0 +1,21 @@
+Northwind Office
+INVOICE
+Invoice No: INV-076581 Date: 2026-09-12
+Bill To: Emre Smith
+No 207 Park Road
+60908 Ankara
+Item Qty Price Total
+Ink cartridge 3 175.61 526.83
+Water 6x1.5L 12 210.93 2,531.10
+Milk 1L 10 392.56 3,925.63
+USB cable 2 16.00 31.99
+USB cable 11 308.45 3,392.92
+Coffee beans 1kg 2 146.10 292.20
+Keyboard 1 149.57 149.57
+HDMI adapter 3 55.67 167.00
+Subtotal 11,017.25
+VAT 18% 1,983.11
+TOTAL DUE 13,000.36
+IBAN: TR421391780600325579286016
+Keep this document for your records and tax purposes.
+Payment is due within 30 days of the invoice date.

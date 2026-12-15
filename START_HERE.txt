@@ -1,0 +1,33 @@
+CSA Compressor v3 (command line) - how to run on Windows
+========================================================
+
+1. EXTRACT the zip first (right-click -> Extract All...) and open the "csacomp" folder.
+
+2. Install the STANDARD Python 3.10 - 3.14 (64-bit) from https://www.python.org/downloads/
+   Not the free-threaded build (3.14t): OpenCV has no package for it.
+   Tick "Add python.exe to PATH".
+
+3. Install Tesseract OCR (needed for --ocr and for the tests):
+   https://github.com/UB-Mannheim/tesseract/wiki   (default folder C:\Program Files\Tesseract-OCR)
+
+4. Double-click  setup.bat      (creates .venv, installs numpy + opencv)
+
+5. Optional, faster: install "Microsoft C++ Build Tools" (Desktop development with C++),
+   then double-click  build_native.bat   -> it must end with "ALL OK".
+
+6. Compress (the file-size limit is ALWAYS given by you, in KB):
+
+     .venv\Scripts\activate
+     python csa_cli.py C:\scans\invoice.png --budget 150
+     python csa_cli.py C:\scans --budget 150 --ocr -q
+
+   While OCR runs, Ctrl+F stops it (files kept, OCR results discarded).
+   If Ctrl+F opens a search box in your terminal, add  --stop-key esc.
+
+7. Test on YOUR dataset (images\, gt\, meta.csv - nothing is generated):
+
+     python csa_test.py all --data C:\"PATHTODATASET" --budgets 128 --out results
+
+   Output in results\ : grid.csv, originals.csv, estimates.csv, tables.md,
+   summary.json, tuning.csv, method_results_test.csv, fast_validation.csv,
+   figures\*.png

@@ -1,0 +1,12 @@
+Membership Application Form
+Reference: APP-7460885
+Full Name: Lucas Schmidt
+ID Number: 49231872301
+Date of Birth: 15/06/1969
+Phone: +90 517 223 71 18
+Email: lucas.schmidt@example.com
+Address: No 21 Inonu Blv.
+78690 Ankara
+Signed on: 2024-09-04
+I confirm that the information given above is correct.
+Personal data is processed according to the privacy notice.

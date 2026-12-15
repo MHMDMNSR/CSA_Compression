@@ -1,0 +1,18 @@
+Northwind Office
+INVOICE
+Invoice No: INV-522639 Date: 2023-06-09
+Bill To: Lucas Sahin
+No 167 Cumhuriyet Sok.
+79886 Bursa
+Item Qty Price Total
+Office chair 7 182.44 1,277.10
+Monitor stand 8 245.09 1,960.71
+Water 6x1.5L 7 194.64 1,362.49
+HDMI adapter 3 84.92 254.75
+Folder set 9 364.01 3,276.10
+Subtotal 8,131.15
+VAT 18% 1,463.61
+TOTAL DUE 9,594.76
+IBAN: TR843120418038253302893888
+Returns are accepted within 14 days with this receipt.
+Goods remain our property until paid in full.

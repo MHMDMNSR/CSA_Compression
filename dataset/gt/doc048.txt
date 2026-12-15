@@ -1,0 +1,18 @@
+Marmara Logistics
+INVOICE
+Invoice No: INV-442301 Date: 2025-04-13
+Bill To: Elif Sahin
+No 228 Main Street
+69440 Madrid
+Item Qty Price Total
+Cheese 500g 7 53.12 371.83
+Tea 500g 3 394.82 1,184.45
+Paper A4 box 4 114.89 459.56
+Rice 2kg 2 367.40 734.80
+HDMI adapter 8 396.71 3,173.69
+Subtotal 5,924.33
+VAT 18% 1,066.38
+TOTAL DUE 6,990.71
+IBAN: TR273405941410538176780537
+Goods remain our property until paid in full.
+Returns are accepted within 14 days with this receipt.

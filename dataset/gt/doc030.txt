@@ -1,0 +1,12 @@
+Membership Application Form
+Reference: APP-5630226
+Full Name: Selin Brown
+ID Number: 06923786172
+Date of Birth: 11/10/1978
+Phone: +90 522 105 84 28
+Email: selin.brown@example.com
+Address: No 42 Ataturk Cad.
+49412 Berlin
+Signed on: 2026-01-21
+I confirm that the information given above is correct.
+Personal data is processed according to the privacy notice.

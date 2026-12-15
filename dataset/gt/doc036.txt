@@ -1,0 +1,19 @@
+Delta Print Co.
+INVOICE
+Invoice No: INV-611015 Date: 2026-03-01
+Bill To: Nora Arslan
+No 92 Park Road
+91312 Ankara
+Item Qty Price Total
+Paper A4 box 11 233.09 2,564.04
+Tomatoes 1kg 2 71.76 143.53
+Wireless mouse 6 85.99 515.97
+Paper A4 box 6 63.41 380.48
+Wireless mouse 1 369.38 369.38
+Water 6x1.5L 3 114.73 344.19
+Subtotal 4,317.58
+VAT 18% 777.16
+TOTAL DUE 5,094.74
+IBAN: TR588207125589034250032487
+Keep this document for your records and tax purposes.
+Goods remain our property until paid in full.

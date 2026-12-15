@@ -1,0 +1,20 @@
+Kuzey Teknoloji A.S.
+INVOICE
+Invoice No: INV-760964 Date: 2024-02-15
+Bill To: Zeynep Novak
+No 42 Main Street
+65337 Antalya
+Item Qty Price Total
+Monitor stand 8 392.94 3,143.50
+Water 6x1.5L 8 304.35 2,434.78
+Folder set 11 348.01 3,828.15
+Folder set 8 226.40 1,811.18
+Coffee beans 1kg 11 80.53 885.85
+USB cable 2 270.12 540.24
+Folder set 7 95.97 671.81
+Subtotal 13,315.51
+VAT 18% 2,396.79
+TOTAL DUE 15,712.31
+IBAN: TR689235379435217755615081
+Payment is due within 30 days of the invoice date.
+Keep this document for your records and tax purposes.

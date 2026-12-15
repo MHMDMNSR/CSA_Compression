@@ -1,0 +1,21 @@
+Anatolia Foods
+INVOICE
+Invoice No: INV-875110 Date: 2024-11-19
+Bill To: Lena Celik
+No 29 Mill Lane
+55190 Istanbul
+Item Qty Price Total
+Stapler 3 215.51 646.54
+Monitor stand 3 294.33 883.00
+Office chair 7 141.24 988.69
+Water 6x1.5L 3 313.91 941.74
+Office chair 4 353.87 1,415.48
+Keyboard 8 289.45 2,315.57
+Desk lamp 6 309.93 1,859.58
+Tea 500g 8 145.60 1,164.78
+Subtotal 10,215.38
+VAT 18% 1,838.77
+TOTAL DUE 12,054.14
+IBAN: TR956595650883724037457777
+Please quote the invoice number with your payment.
+Thank you for your business and continued trust.

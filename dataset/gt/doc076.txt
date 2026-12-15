@@ -1,0 +1,20 @@
+Bosphorus Trading
+INVOICE
+Invoice No: INV-520794 Date: 2023-11-15
+Bill To: Daniel Brown
+No 200 Inonu Blv.
+27901 Bursa
+Item Qty Price Total
+Milk 1L 4 13.04 52.17
+Desk lamp 1 47.26 47.26
+Stapler 6 269.53 1,617.19
+Paper A4 box 5 241.16 1,205.78
+Tea 500g 12 215.78 2,589.37
+Label roll 12 380.29 4,563.47
+Office chair 5 175.20 875.98
+Subtotal 10,951.24
+VAT 18% 1,971.22
+TOTAL DUE 12,922.46
+IBAN: TR730093933483538871004221
+Please quote the invoice number with your payment.
+Late payments are subject to a monthly fee of 1.5 percent.

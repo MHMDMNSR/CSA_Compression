@@ -1,0 +1,12 @@
+Membership Application Form
+Reference: APP-1513104
+Full Name: Lucas Demir
+ID Number: 12764047164
+Date of Birth: 09/06/2001
+Phone: +90 524 314 60 49
+Email: lucas.demir@example.com
+Address: No 45 Main Street
+65355 London
+Signed on: 2025-01-20
+I confirm that the information given above is correct.
+Personal data is processed according to the privacy notice.

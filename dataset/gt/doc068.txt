@@ -1,0 +1,18 @@
+Delta Print Co.
+INVOICE
+Invoice No: INV-673685 Date: 2026-12-18
+Bill To: Elif Novak
+No 15 Oak Avenue
+44759 Madrid
+Item Qty Price Total
+Office chair 9 71.50 643.50
+Tape dispenser 1 148.44 148.44
+Milk 1L 4 289.31 1,157.24
+Folder set 8 236.81 1,894.49
+Milk 1L 12 238.46 2,861.55
+Subtotal 6,705.21
+VAT 18% 1,206.94
+TOTAL DUE 7,912.15
+IBAN: TR773164499736846848840518
+Thank you for your business and continued trust.
+Keep this document for your records and tax purposes.

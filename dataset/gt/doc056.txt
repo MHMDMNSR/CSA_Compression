@@ -1,0 +1,21 @@
+Bosphorus Trading
+INVOICE
+Invoice No: INV-125357 Date: 2024-10-25
+Bill To: Burak Celik
+No 131 Cumhuriyet Sok.
+18821 Antalya
+Item Qty Price Total
+Folder set 11 186.04 2,046.39
+Printer toner 9 15.54 139.82
+Bread 6 361.97 2,171.81
+Monitor stand 5 388.10 1,940.50
+Notebook pack 1 159.67 159.67
+Office chair 3 58.55 175.64
+Desk lamp 4 330.20 1,320.82
+Coffee beans 1kg 9 3.99 35.92
+Subtotal 7,990.56
+VAT 18% 1,438.30
+TOTAL DUE 9,428.86
+IBAN: TR102426293502306466013377
+Thank you for your business and continued trust.
+Payment is due within 30 days of the invoice date.

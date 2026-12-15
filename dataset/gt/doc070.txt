@@ -1,0 +1,12 @@
+Membership Application Form
+Reference: APP-9061871
+Full Name: Hannah Schmidt
+ID Number: 51705236138
+Date of Birth: 21/11/1971
+Phone: +90 536 367 82 62
+Email: hannah.schmidt@example.com
+Address: No 37 Main Street
+72939 Vienna
+Signed on: 2023-03-25
+I confirm that the information given above is correct.
+Personal data is processed according to the privacy notice.

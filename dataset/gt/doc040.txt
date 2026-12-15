@@ -1,0 +1,20 @@
+Blue Harbor Inc.
+INVOICE
+Invoice No: INV-429354 Date: 2023-05-20
+Bill To: Maria Celik
+No 81 Istiklal Cad.
+88707 Izmir
+Item Qty Price Total
+Keyboard 1 315.81 315.81
+USB cable 6 320.66 1,923.93
+Bread 7 148.11 1,036.74
+Label roll 9 250.46 2,254.10
+Olive oil 10 19.59 195.87
+Coffee beans 1kg 10 287.49 2,874.91
+Printer toner 12 184.97 2,219.62
+Subtotal 10,820.97
+VAT 18% 1,947.78
+TOTAL DUE 12,768.75
+IBAN: TR859403856679554818097536
+Please quote the invoice number with your payment.
+Late payments are subject to a monthly fee of 1.5 percent.

@@ -1,0 +1,21 @@
+Kuzey Teknoloji A.S.
+INVOICE
+Invoice No: INV-390583 Date: 2026-02-05
+Bill To: Sofia Hassan
+No 35 Main Street
+47351 Berlin
+Item Qty Price Total
+Tape dispenser 12 18.84 226.05
+Rice 2kg 12 59.27 711.26
+Milk 1L 11 137.53 1,512.79
+Printer toner 8 241.92 1,935.35
+Label roll 7 285.09 1,995.63
+Office chair 2 363.96 727.93
+Ink cartridge 9 371.09 3,339.79
+Whiteboard pen 3 293.35 880.04
+Subtotal 11,328.84
+VAT 18% 2,039.19
+TOTAL DUE 13,368.03
+IBAN: TR287813027474966727881100
+Returns are accepted within 14 days with this receipt.
+Late payments are subject to a monthly fee of 1.5 percent.

@@ -1,0 +1,12 @@
+Membership Application Form
+Reference: APP-7512973
+Full Name: Selin Keller
+ID Number: 11421570772
+Date of Birth: 06/11/1964
+Phone: +90 512 142 87 46
+Email: selin.keller@example.com
+Address: No 69 Main Street
+82924 Ankara
+Signed on: 2026-06-13
+I confirm that the information given above is correct.
+Personal data is processed according to the privacy notice.

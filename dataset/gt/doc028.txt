@@ -1,0 +1,22 @@
+Bosphorus Trading
+INVOICE
+Invoice No: INV-796437 Date: 2025-09-13
+Bill To: Elif Schmidt
+No 218 Oak Avenue
+13229 Istanbul
+Item Qty Price Total
+Office chair 2 32.67 65.34
+Printer toner 6 387.77 2,326.61
+Label roll 3 142.06 426.17
+Desk lamp 4 380.13 1,520.54
+Keyboard 12 272.54 3,270.48
+Whiteboard pen 2 136.27 272.54
+Bread 9 305.20 2,746.76
+Printer toner 3 325.60 976.79
+Tape dispenser 5 280.49 1,402.44
+Subtotal 13,007.66
+VAT 18% 2,341.38
+TOTAL DUE 15,349.04
+IBAN: TR162942729071501163148479
+Please quote the invoice number with your payment.
+Payment is due within 30 days of the invoice date.

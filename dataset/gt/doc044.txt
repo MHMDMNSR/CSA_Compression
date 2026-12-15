@@ -1,0 +1,18 @@
+Atlas Supply Ltd.
+INVOICE
+Invoice No: INV-357790 Date: 2024-12-05
+Bill To: Mehmet Novak
+No 35 Inonu Blv.
+38060 Antalya
+Item Qty Price Total
+Label roll 9 75.80 682.18
+Tomatoes 1kg 11 114.70 1,261.66
+Ink cartridge 9 116.04 1,044.32
+Monitor stand 4 67.47 269.88
+Monitor stand 11 273.68 3,010.50
+Subtotal 6,268.55
+VAT 18% 1,128.34
+TOTAL DUE 7,396.89
+IBAN: TR404335358869706699394335
+Keep this document for your records and tax purposes.
+Please quote the invoice number with your payment.

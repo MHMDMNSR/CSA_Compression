@@ -1,0 +1,12 @@
+Membership Application Form
+Reference: APP-8816017
+Full Name: Selin Rossi
+ID Number: 79715532021
+Date of Birth: 11/03/1991
+Phone: +90 526 360 34 64
+Email: selin.rossi@example.com
+Address: No 137 Park Road
+86027 Bursa
+Signed on: 2024-04-05
+I confirm that the information given above is correct.
+Personal data is processed according to the privacy notice.

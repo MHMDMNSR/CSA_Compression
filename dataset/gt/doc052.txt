@@ -1,0 +1,20 @@
+Blue Harbor Inc.
+INVOICE
+Invoice No: INV-215277 Date: 2024-05-01
+Bill To: Omar Keller
+No 125 Bagdat Cad.
+71411 London
+Item Qty Price Total
+Desk lamp 7 270.81 1,895.70
+Notebook pack 5 148.53 742.63
+Bread 12 36.95 443.40
+Wireless mouse 3 332.87 998.60
+Monitor stand 1 308.71 308.71
+Keyboard 11 265.67 2,922.36
+Cheese 500g 4 369.37 1,477.48
+Subtotal 8,788.89
+VAT 18% 1,582.00
+TOTAL DUE 10,370.89
+IBAN: TR824165761330563367917628
+Payment is due within 30 days of the invoice date.
+Goods remain our property until paid in full.

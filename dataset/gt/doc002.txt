@@ -1,0 +1,12 @@
+Membership Application Form
+Reference: APP-4741897
+Full Name: Selin Yilmaz
+ID Number: 89632247299
+Date of Birth: 20/05/1994
+Phone: +90 515 824 65 75
+Email: selin.yilmaz@example.com
+Address: No 13 Oak Avenue
+39554 Istanbul
+Signed on: 2024-10-06
+I confirm that the information given above is correct.
+Personal data is processed according to the privacy notice.

@@ -1,0 +1,21 @@
+Marmara Logistics
+INVOICE
+Invoice No: INV-686253 Date: 2026-05-23
+Bill To: Omar Rossi
+No 55 Ataturk Cad.
+57278 Istanbul
+Item Qty Price Total
+Wireless mouse 3 219.97 659.91
+Printer toner 9 12.41 111.69
+Wireless mouse 10 279.58 2,795.84
+USB cable 5 252.11 1,260.56
+Printer toner 6 19.39 116.36
+Desk lamp 4 160.18 640.71
+Coffee beans 1kg 3 17.60 52.79
+Tape dispenser 10 187.69 1,876.90
+Subtotal 7,514.77
+VAT 18% 1,352.66
+TOTAL DUE 8,867.43
+IBAN: TR417870721566853912897530
+Returns are accepted within 14 days with this receipt.
+Late payments are subject to a monthly fee of 1.5 percent.

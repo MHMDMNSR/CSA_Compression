@@ -1,0 +1,12 @@
+Membership Application Form
+Reference: APP-4009759
+Full Name: Omar Celik
+ID Number: 07464396785
+Date of Birth: 06/12/1979
+Phone: +90 559 652 77 24
+Email: omar.celik@example.com
+Address: No 26 Lake View Dr.
+92181 Berlin
+Signed on: 2025-12-26
+I confirm that the information given above is correct.
+Personal data is processed according to the privacy notice.

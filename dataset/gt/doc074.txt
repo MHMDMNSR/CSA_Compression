@@ -1,0 +1,12 @@
+Membership Application Form
+Reference: APP-9903957
+Full Name: Nora Novak
+ID Number: 65202179177
+Date of Birth: 27/10/1965
+Phone: +90 521 567 59 92
+Email: nora.novak@example.com
+Address: No 42 Cumhuriyet Sok.
+66620 Berlin
+Signed on: 2023-03-15
+I confirm that the information given above is correct.
+Personal data is processed according to the privacy notice.

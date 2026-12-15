@@ -1,0 +1,12 @@
+Membership Application Form
+Reference: APP-6978333
+Full Name: Ayse Demir
+ID Number: 32505476427
+Date of Birth: 15/02/1959
+Phone: +90 540 275 50 90
+Email: ayse.demir@example.com
+Address: No 44 Inonu Blv.
+73661 London
+Signed on: 2025-05-25
+I confirm that the information given above is correct.
+Personal data is processed according to the privacy notice.

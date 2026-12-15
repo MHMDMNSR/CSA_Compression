@@ -1,0 +1,15 @@
+Northwind Office
+No 4 Lake View Dr.
+20170 Vienna
+Date 2024-10-03 18:31
+Office chair 130.09
+Ink cartridge 144.81
+Desk lamp 8.66
+Water 6x1.5L 216.90
+Desk lamp 242.80
+Cheese 500g 39.36
+Tea 500g 116.99
+TOTAL 899.61
+CARD **** **** **** 4547
+Transaction ID TRX728334103
+Thank you for shopping

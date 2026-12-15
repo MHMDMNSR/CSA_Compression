@@ -1,0 +1,12 @@
+Membership Application Form
+Reference: APP-0888422
+Full Name: Emre Dogan
+ID Number: 93816662263
+Date of Birth: 17/03/2000
+Phone: +90 516 953 75 92
+Email: emre.dogan@example.com
+Address: No 130 Park Road
+45249 Izmir
+Signed on: 2025-09-03
+I confirm that the information given above is correct.
+Personal data is processed according to the privacy notice.

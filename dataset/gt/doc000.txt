@@ -1,0 +1,20 @@
+Anatolia Foods
+INVOICE
+Invoice No: INV-616517 Date: 2024-09-14
+Bill To: Nora Schmidt
+No 34 Oak Avenue
+97981 Bursa
+Item Qty Price Total
+Notebook pack 4 319.68 1,278.71
+Rice 2kg 1 272.06 272.06
+Tomatoes 1kg 8 58.81 470.46
+Stapler 12 167.46 2,009.52
+Tape dispenser 1 306.47 306.47
+Tea 500g 8 287.22 2,297.76
+Notebook pack 4 393.27 1,573.08
+Subtotal 8,208.05
+VAT 18% 1,477.45
+TOTAL DUE 9,685.50
+IBAN: TR142410504488134653359714
+Late payments are subject to a monthly fee of 1.5 percent.
+Keep this document for your records and tax purposes.
